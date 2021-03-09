@@ -5,10 +5,9 @@ I'll make this project for **Darice da Cuba** who became completely deaf sinds 2
 # Process
 
 Table of contents:
-- Debrief
-- Research
-- Design Choices
-- End Result
+- [Debrief](https://github.com/davidvanr21/web-typography-20-21/wiki/Web-Typography-Project#debrief)
+- [Research](https://github.com/davidvanr21/web-typography-20-21/wiki/Web-Typography-Project#research)
+- [Design Choices](https://github.com/davidvanr21/web-typography-20-21/wiki/Web-Typography-Project#design-choices)
 
 # Debrief
 All the information I've got for this project is visible on [this](https://github.com/davidvanr21/web-typography-20-21/wiki/Project-description-(Dutch)#web-typography-20202021) page (Dutch only). For making the project clear for myself, I 
