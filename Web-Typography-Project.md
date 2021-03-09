@@ -42,6 +42,14 @@ In general
 ## Exclusive Design Principles
 In the first lecture from Vasilis, we walked through the 4 principles of exclusive design. 
 
+Consider all contexts > Study Situation
+
+Be consistent > Ignore conventions
+
+Prioritise content > Prioritise identity
+
+Add value > Add nonsense
+
 # Design Choices
 I have a few things a need to keep in mind while working on this project. I have my own wishes, but also Vasilis and Darice have their own. **Vasilis** wants me to experiment a lot with as much as different style types. He wants me to make it as crazy as possible to reduce choices afterwards for making it more realistic. **Darice** told us that she's a minimalist and doesn't like to much nonsense around the film. 
 
