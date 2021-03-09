@@ -20,6 +20,7 @@ On the 5th of march we had a short conversation with Darice. We discovered a few
 
 A few aspects where I found some more information about:
 - Blade Runner 2049
+- Noise analysis
 - More about Darice
 - Closed captions
 - Exclusive Design Principles
@@ -27,16 +28,24 @@ A few aspects where I found some more information about:
 ## Blade Runner 2049
 After I watched the movie and watched the scenes a couple of times, I still didn't know exactly what the purpose was of the test. So I found a good [resource](https://bladerunner.fandom.com/wiki/Baseline_test) that explains it very good. This helped me understand the purpose of the test. I did this to have a better idea of the situation that the actor is in. I can use this context for the visualising parts of this project.
 
-The video that we're working on is a combination of two different scenes. The first one (00:00-01:26) is at the beginning of the film, and the second one is further away. But there is a big difference in the two scenes while they look similar. The first test went well and officer K passed it easily. But _having been emotionally compromised by the assumed revelation that his false memories actually happened, K failed the test._ After this, 
+The video that we're working on is a combination of two different scenes. The first one (00:00-01:26) is at the beginning of the film, and the second one is further away. But there is a big difference in the two scenes while they look similar. The first test went well and officer K passed it easily. But _having been emotionally compromised by the assumed revelation that his false memories actually happened, K failed the test._ The emotions are more present in the second half. 
 
 In general
 - The Baseline is designed to test the effects of a Blade Runner's job on his brain and psyche.
 - Officer KD6-3.7 or "K" was subjected to the baseline test on June 30 and July 4, 2049, failing the examination the second time.
 - The length and content of the test was based on the replicant's response time, becoming longer if their response was slow in the first few lines and using more of the poem.
 
+## Noise analysis
+I found out that it is very hard to give character to text and sound, so therefore I'm going to analyse the sounds of the scene. 
+00:00-00:27 - Cinematic music
+00:33-01:15 Very high, annoying noise. Building op the conversation.
+01:27-2:10 - Cinematic music in combination with high noise. 
+
 ## More about Darice de Cuba
 
 ## Closed Captions
+### Closed and Open Captions
+You probably know **Closed Captions**. This method is used by the biggest platforms and can get turned on with the CC button. The major benefit of closed captions is their flexibility. They can be turned on or off by the user, and they can be edited easily because they are a separate file. But there are also Open Captions. These subtitles are kind of "burnt" onto the video and can't be turned off. 
 
 ## Exclusive Design Principles
 In the first lecture from Vasilis, we walked through the 4 principles of exclusive design. 
