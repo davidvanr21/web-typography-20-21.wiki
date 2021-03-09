@@ -4,7 +4,7 @@ I'll make this project for **Darice da Cuba** who became completely deaf sinds 2
 
 # Process
 
-Table of contents:
+Table of content:
 - [Debrief](https://github.com/davidvanr21/web-typography-20-21/wiki/Web-Typography-Project#debrief)
 - [Research](https://github.com/davidvanr21/web-typography-20-21/wiki/Web-Typography-Project#research)
 - [Design Choices](https://github.com/davidvanr21/web-typography-20-21/wiki/Web-Typography-Project#design-choices)
