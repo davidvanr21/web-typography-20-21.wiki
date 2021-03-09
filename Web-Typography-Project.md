@@ -23,6 +23,7 @@ A few aspects where I found some more information about:
 - Noise analysis
 - More about Darice
 - Closed captions
+- Tools
 - Exclusive Design Principles
 
 ## Blade Runner 2049
@@ -42,10 +43,18 @@ I found out that it is very hard to give character to text and sound, so therefo
 01:27-2:10 - Cinematic music in combination with high noise. 
 
 ## More about Darice de Cuba
+On the 5th of march we had a short meeting with Darice. It was the first time that I've spoken to her, but it went very well because of the writing interpreter who was also joined in the call. We had prepared some questions in advance to gain a specific insight into Darice's experiences around watching films. Some very interesting insights came out of the conversation and it helped me to get a clear vision of the life of Darice. 
+
+These are some insights I have been able to gather during the conversation:
+- Darice had a favourite cinema that uses very loud music. Because darice can actually _feel_ the music, she experiences the film a lot better.
+- She loves 
 
 ## Closed Captions
 ### Closed and Open Captions
 You probably know **Closed Captions**. This method is used by the biggest platforms and can get turned on with the CC button. The major benefit of closed captions is their flexibility. They can be turned on or off by the user, and they can be edited easily because they are a separate file. But there are also Open Captions. These subtitles are kind of "burnt" onto the video and can't be turned off. 
+
+## Tools
+There are some platforms that use the Closed Captions which is better than nothing, but it's still not good enough. I was looking for tools or companies that are specific working on subtitles in the visual way, but couldn't find anything useful. For example I came across [subcatch](https://subcatch.nl/) that looked pretty nice at first. So I installed the app they've made, but the subtitles are very static, they also are not in sync with the film and overall, it's not that practical to keep your phone in front of your screen when you're watching a movie.
 
 ## Exclusive Design Principles
 In the first lecture from Vasilis, we walked through the 4 principles of exclusive design. 
