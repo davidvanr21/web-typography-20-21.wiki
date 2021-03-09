@@ -21,8 +21,9 @@ On the 5th of march we had a short conversation with Darice. We discovered a few
 
 A few aspects where I found some more information about:
 - Blade Runner 2049
-- Subtitles, closed captions
 - More about Darice
+- Closed captions
+- Exclusive Design Principles
 
 ## Blade Runner 2049
 After I watched the movie and watched the scenes a couple of times, I still didn't know exactly what the purpose was of the test. So I found a good [resource](https://bladerunner.fandom.com/wiki/Baseline_test) that explains it very good. This helped me understand the purpose of the test. I did this to have a better idea of the situation that the actor is in. I can use this context for the visualising parts of this project.
@@ -36,10 +37,11 @@ In general
 
 ## More about Darice de Cuba
 
+## Closed Captions
+
+## Exclusive Design Principles
+In the first lecture from Vasilis, we walked through the 4 principles of exclusive design. 
+
 # Design Choices
 I have a few things a need to keep in mind while working on this project. I have my own wishes, but also Vasilis and Darice have their own. **Vasilis** wants me to experiment a lot with as much as different style types. He wants me to make it as crazy as possible to reduce choices afterwards for making it more realistic. **Darice** told us that she's a minimalist and doesn't like to much nonsense around the film. 
-
-
-# Exclusive Design Principles
-In the first lecture from Vasilis, we walked through the 4 principles of exclusive design. 
 
