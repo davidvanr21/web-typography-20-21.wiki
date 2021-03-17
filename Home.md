@@ -72,11 +72,20 @@ Add value > Add nonsense
 # Design Choices & Feedback
 I have a few things a need to keep in mind while working on this project. I have my own wishes, but also Vasilis and Darice have their own. **Vasilis** wants me to experiment a lot with as much as different style types. He wants me to make it as crazy as possible to reduce choices afterwards for making it more realistic. **Darice** told us that she's a minimalist and doesn't like to much nonsense around the film. 
 
+## Study Situation
+Study situation is all about getting to know the context of the client we make our product for. In this case it's all about Darice and her capabilities. We had the opportunity to talk two times with her to get to know her situation and 
 
+Be consistent > Ignore conventions
+
+Prioritise content > Prioritise identity
+
+## Add nonsense
+Add nonsense will trigger you to make as much as possible and make things out of your comfort-zone. I adjusted this principle with experimenting with font-colours, background-colours and animation . It think it's more a proces thing than it is for the final product. But to add nonsense while working on the project, you will discover all kinds of possibilities.
 
 ## System Default Font
 In this project we could choose between using a given font with very much variations, but I've chosen to limit myself by the system font of the user. Because this project is all about accessibility and exclusive design, I think it is a better choice to use the user system font. If some users have installed their own font for preference, this project needs to be adjusted to them.
 
+# Feedback
 
 ## Feedback 12 maart
 Vandaag hebben we voor de laatste keer met Darice gesproken. Mijn project stond uiteraard nog een beetje in de stijgers, maar ik heb wel wat kunnen laten zien. De feedback die ik heb gekregen:
