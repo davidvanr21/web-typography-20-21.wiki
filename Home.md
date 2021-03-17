@@ -1,3 +1,5 @@
+# Web Typography Project
+
 In this wiki I will walk you through my process of this three-week project. Let me tell you what this project is all about in a few sentences. The experience of watching a movie is wonderful! The music, sound-effects, visual effects, special effects, great acting and so much more different aspect come together in just one final piece of art. It is an all-encompassing experience. But how can all this, make impact on you when you can't hear any music. How can you feel the tensity when you can't hear the actors screaming or crying? That is the challenge I'm going to 
 
 I'll make this project for **Darice da Cuba** who became completely deaf sinds 2007. The project coach will be **Vasilis van Gemert** with assistent **May Johansson**.
