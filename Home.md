@@ -2,7 +2,7 @@
 
 In this wiki I will walk you through my process of this three-week project. Let me tell you what this project is all about in a few sentences. The experience of watching a movie is wonderful! The music, sound-effects, visual effects, special effects, great acting and so much more different aspect come together in just one final piece of art. It is an all-encompassing experience. But how can all this, make impact on you when you can't hear any music. How can you feel the tensity when you can't hear the actors screaming or crying? That is the challenge I'm working with this project. I will visualise sounds and music through color, animation and subtitles.
 
-I'll make this project for **Darice da Cuba** who became completely deaf since 2007. The project coach will be **Vasilis van Gemert** with assistent **May Johansson**. The debrief can be found in the [READMY.md](https://github.com/davidvanr21/web-typography-20-21) file. Dutch only. The proces of my project can be found here and I categorised it into two main chapters:
+I'll make this project for **Darice da Cuba** who became completely deaf since 2007. The project coach will be **Vasilis van Gemert** with assistent **May Johansson**. The debrief can be found in the [READMY.md](https://github.com/davidvanr21/web-typography-20-21#web-typography-20202021) file. Dutch only. The proces of my project can be found here and I categorised it into two main chapters:
 - [Research](https://github.com/davidvanr21/web-typography-20-21/wiki/Web-Typography-Project#research)
 - [Design Choices & Feeback](https://github.com/davidvanr21/web-typography-20-21/wiki/Web-Typography-Project#design-choices)
 
