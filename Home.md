@@ -2,24 +2,18 @@
 
 In this wiki I will walk you through my process of this three-week project. Let me tell you what this project is all about in a few sentences. The experience of watching a movie is wonderful! The music, sound-effects, visual effects, special effects, great acting and so much more different aspect come together in just one final piece of art. It is an all-encompassing experience. But how can all this, make impact on you when you can't hear any music. How can you feel the tensity when you can't hear the actors screaming or crying? That is the challenge I'm working with this project. I will visualise sounds and music through color, animation and subtitles.
 
-I'll make this project for **Darice da Cuba** who became completely deaf since 2007. The project coach will be **Vasilis van Gemert** with assistent **May Johansson**. The debrief can be found in the [READMY.md](https://github.com/davidvanr21/web-typography-20-21) file. Dutch only.
-
-# Process
-
-Table of content:
+I'll make this project for **Darice da Cuba** who became completely deaf since 2007. The project coach will be **Vasilis van Gemert** with assistent **May Johansson**. The debrief can be found in the [READMY.md](https://github.com/davidvanr21/web-typography-20-21) file. Dutch only. The proces of my project can be found here and I categorised it into two main chapters:
 - [Research](https://github.com/davidvanr21/web-typography-20-21/wiki/Web-Typography-Project#research)
 - [Design Choices & Feeback](https://github.com/davidvanr21/web-typography-20-21/wiki/Web-Typography-Project#design-choices)
 
 # Research
-The main focus of this project was experimenting with CSS, but I think that it is very important to do some research about this subject. What kind of subtitles are there nowadays? What are strong visual components to use and how can you translate this into code? But to know something more about the 
+The main focus of this project was experimenting with CSS and visualise the sounds of the film as good as possible, but I think that it is very important to do some research about this subject before we start creating and coding. What kind of subtitles are there nowadays? What are strong visual components to use and how can you translate this into code? Also I didn't know the movie we were working with. Enough to think about!
 
 A few aspects where I found some more information about:
 - Blade Runner 2049
 - Noise analysis
-- More about Darice
 - Closed captions
 - Tools
-- Exclusive Design Principles
 
 ## Blade Runner 2049
 After I watched the movie and watched the scenes a couple of times, I still didn't know exactly what the purpose was of the test. So I found a good [resource](https://bladerunner.fandom.com/wiki/Baseline_test) that explains it very good. This helped me understand the purpose of the test. I did this to have a better idea of the situation that the actor is in. I can use this context for the visualising parts of this project.
@@ -37,13 +31,6 @@ I found out that it is very hard to give character to text and sound, so therefo
 00:33-01:15 Very high, annoying noise. Building op the conversation.
 01:27-2:10 - Cinematic music in combination with high noise. 
 
-## More about Darice de Cuba
-On the 5th of march we had a short meeting with Darice. It was the first time that I've spoken to her, but it went very well because of the writing interpreter who was also joined in the call. We had prepared some questions in advance to gain a specific insight into Darice's experiences around watching films. Some very interesting insights came out of the conversation and it helped me to get a clear vision of the life of Darice. 
-
-These are some insights I have been able to gather during the conversation:
-- Darice had a favourite cinema that uses very loud music. Because darice can actually _feel_ the music, she experiences the film a lot better.
-- She loves 
-
 ## Closed Captions
 ### Closed and Open Captions
 You probably know **Closed Captions**. This method is used by the biggest platforms and can get turned on with the CC button. The major benefit of closed captions is their flexibility. They can be turned on or off by the user, and they can be edited easily because they are a separate file. But there are also Open Captions. These subtitles are kind of "burnt" onto the video and can't be turned off. 
@@ -58,6 +45,13 @@ I have a few things a need to keep in mind while working on this project. I have
 Study situation is all about getting to know the context of the client we make our product for. In this case it's all about Darice and her capabilities. We had the opportunity to talk two times with her to get to know her situation and 
 
 Study Situation is all about knowing the context you will work in. It's important to know the user who is going to use your product almost always and so it is in this project. On the 5th of march we had a short conversation with Darice. We discovered a few things that could be useful for the project we're working on. 
+
+**More about Darice de Cuba**
+On the 5th of march we had a short meeting with Darice. It was the first time that I've spoken to her, but it went very well because of the writing interpreter who was also joined in the call. We had prepared some questions in advance to gain a specific insight into Darice's experiences around watching films. Some very interesting insights came out of the conversation and it helped me to get a clear vision of the life of Darice. 
+
+These are some insights I have been able to gather during the conversation:
+- Darice had a favourite cinema that uses very loud music. Because darice can actually _feel_ the music, she experiences the film a lot better.
+- She loves 
 
 
 Be consistent > Ignore conventions
