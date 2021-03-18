@@ -1,24 +1,17 @@
 # Web Typography Proces
 
-In this wiki I will walk you through my process of this three-week project. Let me tell you what this project is all about in a few sentences. The experience of watching a movie is wonderful! The music, sound-effects, visual effects, special effects, great acting and so much more different aspect come together in just one final piece of art. It is an all-encompassing experience. But how can all this, make impact on you when you can't hear any music. How can you feel the tensity when you can't hear the actors screaming or crying? That is the challenge I'm going to 
+In this wiki I will walk you through my process of this three-week project. Let me tell you what this project is all about in a few sentences. The experience of watching a movie is wonderful! The music, sound-effects, visual effects, special effects, great acting and so much more different aspect come together in just one final piece of art. It is an all-encompassing experience. But how can all this, make impact on you when you can't hear any music. How can you feel the tensity when you can't hear the actors screaming or crying? That is the challenge I'm working with this project. I will visualise sounds and music through color, animation and subtitles.
 
-I'll make this project for **Darice da Cuba** who became completely deaf sinds 2007. The project coach will be **Vasilis van Gemert** with assistent **May Johansson**.
+I'll make this project for **Darice da Cuba** who became completely deaf since 2007. The project coach will be **Vasilis van Gemert** with assistent **May Johansson**. The debrief can be found in the [READMY.md](https://github.com/davidvanr21/web-typography-20-21) file. Dutch only.
 
 # Process
 
 Table of content:
-- [Debrief](https://github.com/cmda-minor-vid/web-typography-20-21#web-typography-20202021)
 - [Research](https://github.com/davidvanr21/web-typography-20-21/wiki/Web-Typography-Project#research)
 - [Design Choices & Feeback](https://github.com/davidvanr21/web-typography-20-21/wiki/Web-Typography-Project#design-choices)
 
-# Debrief
-All the information I've got for this project is visible on [this](https://github.com/davidvanr21/web-typography-20-21/wiki/Project-description-(Dutch)#web-typography-20202021) page (Dutch only). For making the project clear for myself, I 
-
-> Quote?
-
 # Research
-The main focus of this project was experimenting with CSS, but I think that it is very important to do some research about this subject. What kind of subtitles are there nowadays? What is a strong visual component to use and how can you translate this to code?
-On the 5th of march we had a short conversation with Darice. We discovered a few things that could be useful for the project we're working on. But to know something more about the 
+The main focus of this project was experimenting with CSS, but I think that it is very important to do some research about this subject. What kind of subtitles are there nowadays? What are strong visual components to use and how can you translate this into code? But to know something more about the 
 
 A few aspects where I found some more information about:
 - Blade Runner 2049
@@ -58,22 +51,14 @@ You probably know **Closed Captions**. This method is used by the biggest platfo
 ## Tools
 There are some platforms that use the Closed Captions which is better than nothing, but it's still not good enough. I was looking for tools or companies that are specific working on subtitles in the visual way, but couldn't find anything useful. For example I came across [subcatch](https://subcatch.nl/) that looked pretty nice at first. So I installed the app they've made, but the subtitles are very static, they also are not in sync with the film and overall, it's not that practical to keep your phone in front of your screen when you're watching a movie.
 
-## Exclusive Design Principles
-In the first lecture from Vasilis, we walked through the 4 principles of exclusive design. 
-
-Consider all contexts > Study Situation
-
-Be consistent > Ignore conventions
-
-Prioritise content > Prioritise identity
-
-Add value > Add nonsense
-
 # Design Choices & Feedback
 I have a few things a need to keep in mind while working on this project. I have my own wishes, but also Vasilis and Darice have their own. **Vasilis** wants me to experiment a lot with as much as different style types. He wants me to make it as crazy as possible to reduce choices afterwards for making it more realistic. **Darice** told us that she's a minimalist and doesn't like to much nonsense around the film. 
 
 ## Study Situation
 Study situation is all about getting to know the context of the client we make our product for. In this case it's all about Darice and her capabilities. We had the opportunity to talk two times with her to get to know her situation and 
+
+Study Situation is all about knowing the context you will work in. It's important to know the user who is going to use your product almost always and so it is in this project. On the 5th of march we had a short conversation with Darice. We discovered a few things that could be useful for the project we're working on. 
+
 
 Be consistent > Ignore conventions
 
