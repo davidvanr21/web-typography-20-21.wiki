@@ -11,10 +11,9 @@ I'll make this project for **Darice da Cuba** who became completely deaf since 2
 The main focus of this project was experimenting with CSS and visualise the sounds of the film as good as possible, but I think that it is very important to do some research about this subject before we start creating and coding. What kind of subtitles are there nowadays? What are strong visual components to use and how can you translate this into code? Also I didn't know the movie we were working with. Enough to think about!
 
 A few aspects where I found some more information about:
-- Blade Runner 2049
-- Noise analysis
-- Closed captions
-- Tools
+- [Blade Runner 2049](https://github.com/davidvanr21/web-typography-20-21/wiki#blade-runner-2049)
+- [Closed captions](https://github.com/davidvanr21/web-typography-20-21/wiki#closed-captions)
+- [Tools](https://github.com/davidvanr21/web-typography-20-21/wiki#tools)
 
 ## Blade Runner 2049
 After I watched the movie and watched the scenes a couple of times, I still didn't know exactly what the purpose was of the test that officer K needed to do. So I found a good [resource](https://bladerunner.fandom.com/wiki/Baseline_test) that helped me out a lot. This helped me understand the purpose of the test. I did this to have a better idea of the situation that the actor is in too translate that to a great visualisation. I can use this context for the visualising parts of this project.
@@ -68,7 +67,7 @@ In this project we could choose between using a given font with very much variat
 
 While I was experimenting with animations and options for the project. I had the plan to add some other stuff that after long trying didn't work in my code. The things that are possible to add sometime are:
 - **Background Gradient effect:** a more random background effect I came across and really liked was [this](https://codepen.io/ray7551/pen/EbVmZd) one. I think it will ad some more character to the second scene of the video. It is a more floaty and wavy effect that fits the movie.
-- Animated text: in the second scene the man who is testing Officer K has suddenly more emotion in his voice than the first scene. I tried to animatie these sentences in certain ways, but it didn't work out in my final code. To practise the code I've made a codepen for how it could look like which you can see [here]https://codepen.io/davidvanr21/pen/LYbKGzR(). I also wanted to make some sentences zoom in a bit, but [that effect](https://jsfiddle.net/thirtydot/6HCRs/) only worked out with a `:hover` in the code which is not very useful for Closed Captions.
+- **Animated text:** in the second scene the man who is testing Officer K has suddenly more emotion in his voice than the first scene. I tried to animatie these sentences in certain ways, but it didn't work out in my final code. To practise the code I've made a codepen for how it could look like which you can see [here]https://codepen.io/davidvanr21/pen/LYbKGzR(). I also wanted to make some sentences zoom in a bit, but [that effect](https://jsfiddle.net/thirtydot/6HCRs/) only worked out with a `:hover` in the code which is not very useful for Closed Captions.
 I really do like this project and I think there can be more done for the ones who are deaf. A good user experience is still a bit far away. 
 
 
