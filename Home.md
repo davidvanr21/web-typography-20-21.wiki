@@ -2,7 +2,7 @@
 
 In this wiki I will walk you through my process of this three-week project. Let me tell you what this project is all about in a few sentences. The experience of watching a movie is wonderful! The music, sound-effects, visual effects, special effects, great acting and so much more different aspect come together in just one final piece of art. It is an all-encompassing experience. But how can all this, make impact on you when you can't hear any music. How can you feel the tensity when you can't hear the actors screaming or crying? That is the challenge I'm working with this project. I will visualise sounds and music through color, animation and subtitles.
 
-I'll make this project for **Darice da Cuba** who became completely deaf since 2007. The project coach will be **Vasilis van Gemert** with assistent **May Johansson**. The debrief can be found in the [READMY.md](https://github.com/davidvanr21/web-typography-20-21#web-typography-20202021) file. Dutch only. The proces of my project can be found here and I categorised it into two main chapters:
+I'll make this project for **Darice da Cuba** who became completely deaf since 2007. The project coach will be **Vasilis van Gemert** with assistent **May Johansson**. The debrief can be found in the [README.md](https://github.com/davidvanr21/web-typography-20-21#web-typography-20202021) file. Dutch only. The proces of my project can be found here and I categorised it into two main chapters:
 - [Research](https://github.com/davidvanr21/web-typography-20-21/wiki/Web-Typography-Project#research)
 - [Inclusive Design Principles](https://github.com/davidvanr21/web-typography-20-21/wiki/Web-Typography-Project#design-choices)
 - [Design Choices & Feeback](https://github.com/davidvanr21/web-typography-20-21/wiki/Web-Typography-Project#design-choices)
@@ -71,9 +71,11 @@ Add nonsense will trigger you to make as much as possible and make things out of
 
 In this project we could choose between using a given font with very much variations, but I've chosen to limit myself by the system font of the user. Because this project is all about accessibility and exclusive design, I think it is a better choice to use the user system font. If some users have installed their own font for preference, this project needs to be adjusted to them.
 
-** Future Idead **
+**Future Idead**
+
 While I was experimenting with animations and options for the project. I had the plan to add some other stuff that after long trying didn't work in my code. The things that are possible to add sometime are:
-- Background Gradient effect: a more random background effect I came across and really liked was [this](https://codepen.io/ray7551/pen/EbVmZd) one. I think it will ad some more character to the second scene of the video. It is a more floaty and wavy effect that fits the movie.
+- **Background Gradient effect:** a more random background effect I came across and really liked was [this](https://codepen.io/ray7551/pen/EbVmZd) one. I think it will ad some more character to the second scene of the video. It is a more floaty and wavy effect that fits the movie.
+- Ania
 I really do like this project and I think there can be more done for the ones who are deaf. A good user experience is still a bit far away. 
 
 
