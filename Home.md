@@ -25,12 +25,6 @@ Some things that are good to know to understand the scene a bit better:
 - Officer KD6-3.7 or "K" (later in the film: Joe) was subjected to the baseline test on June 30 and July 4, 2049, failing the examination the second time.
 - The length and content of the test was based on the replicant's response time, becoming longer if their response was slow in the first few lines and using more of the poem.
 
-## Noise analysis
-I found out that it is very hard to give character to text and sound, so therefore I'm going to analyse the sounds of the scene. 
-00:00-00:27 - Cinematic music
-00:33-01:15 Very high tone that's giving me a uplifting feeling as a viewer. Building op the conversation.
-01:27-2:10 - Cinematic music in combination with high noise. 
-
 ## Closed Captions
 ### Closed and Open Captions
 You probably know **Closed Captions**. This method is used by the biggest platforms and can get turned on with the CC button. The major benefit of closed captions is their flexibility. They can be turned on or off by the user, and they can be edited easily because they are a separate file. But there are also Open Captions. These subtitles are kind of "burnt" onto the video and can't be turned off. 
@@ -39,12 +33,16 @@ You probably know **Closed Captions**. This method is used by the biggest platfo
 There are some platforms that use the Closed Captions which is better than nothing, but it's still not good enough. I was looking for tools or companies that are specific working on subtitles in the visual way, but couldn't find anything useful. For example I came across [subcatch](https://subcatch.nl/) that looked pretty nice at first. So I installed the app they've made, but the subtitles are very static, they also are not in sync with the film and overall, it's not that practical to keep your phone in front of your screen when you're watching a movie.
 
 # Design Choices & Feedback
-I have a few things a need to keep in mind while working on this project. I have my own wishes, but also Vasilis and Darice have their own. **Vasilis** wants me to experiment a lot with as much as different style types. He wants me to make it as crazy as possible to reduce choices afterwards for making it more realistic. **Darice** told us that she's a minimalist and doesn't like to much nonsense around the film. 
+I have a few things a need to keep in mind while working on this project. I have my own wishes, but also Vasilis and Darice have their own. **Vasilis** wants me to experiment a lot with as much as different style types and colors. He wants me to make it as crazy as possible to reduce choices afterwards. **Darice** told us that she's a minimalist and doesn't like to much nonsense around the film. A interesting combination of different types of views. 
+
+Because this project case is so unique, it's very important too make good decisions for the final file. Before I started this project, I already had a vision to make the project as realistic as possible. With this, I mean that the project could be used in cinemas and big platforms (such as Netflix or Amazon Prime). With this idea in mind, it
 
 ## Study Situation
-Study situation is all about getting to know the context of the client we make our product for. In this case it's all about Darice and her capabilities. We had the opportunity to talk two times with her to get to know her situation and 
-
-Study Situation is all about knowing the context you will work in. It's important to know the user who is going to use your product almost always and so it is in this project. On the 5th of march we had a short conversation with Darice. We discovered a few things that could be useful for the project we're working on. 
+Study situation is all about getting to know the context of the client we make our product for. In this case it's all about Darice and her capabilities. We had the opportunity to talk two times with her to get to know her situation. It's important to know the user who is going to use your product almost always and so it is in this project. On the 5th of march we had a short conversation with Darice. We discovered a few things that could be useful for the project we're working on. A few things that really interested me after the meeting were:
+- Because she was born with a deviation and became deaf when she was in her late 20's, she didn't learn sign language. 
+- Darice doesn't like to much nonsense around the video and does prefer a minimalistic style.
+- 
+- 
 
 **More about Darice de Cuba**
 On the 5th of march we had a short meeting with Darice. It was the first time that I've spoken to her, but it went very well because of the writing interpreter who was also joined in the call. We had prepared some questions in advance to gain a specific insight into Darice's experiences around watching films. Some very interesting insights came out of the conversation and it helped me to get a clear vision of the life of Darice. 
@@ -54,9 +52,11 @@ These are some insights I have been able to gather during the conversation:
 - She loves 
 
 
-Be consistent > Ignore conventions
+## Ignore conventions
+With this principle, we were triggered to not make the project much the same. With this I mean the consistency that is allowed to be broken. It's OK to use colours or patterns in the second half of the scene, that are not being used in the first half. I used this pattern with making a big different between the two scenes. The first scene has a few visualised sounds at the beginning, but has a clear feeling the whole time. The second scene is much more dramatic which I visualised through new colours, font-weights and animations. In this example it's not wrong to make the two scenes that different. It's all about visualising the emotion of the scene and if it is necessary to change colours to realise that feeling, it had to be done.
 
-Prioritise content > Prioritise identity
+## Prioritise identity
+This is about prioritising the different perspectives of the stakeholders of this project. As I mentioned before, the vision of Darice is different than the vision of me and Vasilis. With using colours that are coming back in the movie, I used the identity of the film. With a minimalistic first scene, I thought about the preferences of Darice. The colours and animations in scene 2 are more experimental for a. This all together makes the product very good and complete if you ask me.
 
 ## Add nonsense
 Add nonsense will trigger you to make as much as possible and make things out of your comfort-zone. I adjusted this principle with experimenting with font-colours, background-colours and animation . It think it's more a proces thing than it is for the final product. But to add nonsense while working on the project, you will discover all kinds of possibilities.
@@ -66,11 +66,13 @@ In this project we could choose between using a given font with very much variat
 
 # Feedback
 
+In Dutch only
+
 ## Feedback 12 maart
 Vandaag hebben we voor de laatste keer met Darice gesproken. Mijn project stond uiteraard nog een beetje in de stijgers, maar ik heb wel wat kunnen laten zien. De feedback die ik heb gekregen:
 
 - Omschrijving van achtergrondgeluiden toevoegen (was ik ook al wel van plan, maar nog geen goede manier gevonden)
-- "Fuck off skinn-job" soort van fluistert visualiseren. Darice was er pas deze week achter gekomen dat dit dus zacht en agressief wordt geuit. 
+- "Fuck off skinn-job" soort van fluisterend visualiseren. Darice was er pas deze week achter gekomen dat dit dus zacht en agressief wordt geuit. 
 
 Feedback Vasilis
 - Geluiden nog niet gevisualiseerd, werk dit uit (al wel gedaan, maar niet zichtbaar door grote video)
@@ -85,7 +87,7 @@ Inspiratie die ik kreeg na de feedback-sessie voor mijn project:
 
 ## Feedback 16 maart
 
-Vandaag was ik erg tevreden met het werk wat ik van te voren had gemaakt. Ik kon compleet beeld geven van de eerste scene die ik in zijn geheel had afgemaakt. Ik was erg tevreden over de details van de clip path die ik had gebruikt en de duidelijke ondertiteling die over de video heen staat. De feedback die ik van Vasilis had gekregen was het volgende:
+Vandaag was ik erg tevreden met het werk dat ik van te voren had gemaakt. Ik kon een compleet beeld geven van de eerste scene die ik in zijn geheel had afgemaakt. Ik was erg tevreden over de details van de clip path die ik had gebruikt en de duidelijke ondertiteling die over de video heen staat. De feedback die ik van Vasilis had gekregen was het volgende:
 - Over het algemeen ging het vooral over het experimentele naar voren laten komen. Vasilis gaf direct aan dat deze versie vooral voor Darice gericht was met een minimalistische look. Ik gaf aan dat ik dit heb ontworpen vanuit een realistisch perspectief en een generieke manier die toe te passen zou zijn tijdens het kijken van Netflix o.i.d. Hierin kan ik nog wat meer experimenteren omdat de opties nu nog wat mager zijn volgens Vasilis. Ik kan vooral de ondertiteling zelf nog wat spannender maken en wat meer uitproberen dan alleen de achtergrondkleur veranderen.
 
 Inspiratie
