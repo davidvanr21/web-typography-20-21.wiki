@@ -42,19 +42,12 @@ I have a few things a need to keep in mind while working on this project. I have
 Because this project case is so unique, it's very important too make good decisions for the final file. Before I started this project, I already had a vision to make the project as realistic as possible. With this, I mean that the project could be used in cinemas and big platforms (such as Netflix or Amazon Prime). With this idea in mind, it
 
 ## Study Situation
-Study situation is all about getting to know the context of the client we make our product for. In this case it's all about Darice and her capabilities. We had the opportunity to talk two times with her to get to know her situation. It's important to know the user who is going to use your product almost always and so it is in this project. On the 5th of march we had a short conversation with Darice. We discovered a few things that could be useful for the project we're working on. A few things that really interested me after the meeting were:
-- Because she was born with a deviation and became deaf when she was in her late 20's, she didn't learn sign language. 
-- Darice doesn't like to much nonsense around the video and does prefer a minimalistic style.
-- 
-- 
-
-**More about Darice de Cuba**
-On the 5th of march we had a short meeting with Darice. It was the first time that I've spoken to her, but it went very well because of the writing interpreter who was also joined in the call. We had prepared some questions in advance to gain a specific insight into Darice's experiences around watching films. Some very interesting insights came out of the conversation and it helped me to get a clear vision of the life of Darice. 
+Study situation is all about getting to know the context of the client we make our product for. In this case it's all about Darice and her capabilities. We had the opportunity to talk two times with her to get to know her situation. It's important to know the user who is going to use your product almost always and so it is in this project. On the 5th of march we had a short meeting with Darice. It was the first time that I've spoken to her, but it went very well because of the writing interpreter who was also joined in the call. We had prepared some questions in advance to gain a specific insight into Darice's experiences around watching films. Some very interesting insights came out of the conversation and it helped me to get a clear vision of the life of Darice. 
 
 These are some insights I have been able to gather during the conversation:
 - Darice had a favourite cinema that uses very loud music. Because darice can actually _feel_ the music, she experiences the film a lot better.
-- She loves 
-
+- Because she was born with a deviation and became deaf when she was in her late 20's, she didn't learn sign language. 
+- Darice doesn't like to much nonsense around the video and does prefer a minimalistic style.
 
 ## Ignore conventions
 With this principle, we were triggered to not make the project much the same. With this I mean the consistency that is allowed to be broken. It's OK to use colours or patterns in the second half of the scene, that are not being used in the first half. I used this pattern with making a big different between the two scenes. The first scene has a few visualised sounds at the beginning, but has a clear feeling the whole time. The second scene is much more dramatic which I visualised through new colours, font-weights and animations. In this example it's not wrong to make the two scenes that different. It's all about visualising the emotion of the scene and if it is necessary to change colours to realise that feeling, it had to be done.
@@ -75,7 +68,7 @@ In this project we could choose between using a given font with very much variat
 
 While I was experimenting with animations and options for the project. I had the plan to add some other stuff that after long trying didn't work in my code. The things that are possible to add sometime are:
 - **Background Gradient effect:** a more random background effect I came across and really liked was [this](https://codepen.io/ray7551/pen/EbVmZd) one. I think it will ad some more character to the second scene of the video. It is a more floaty and wavy effect that fits the movie.
-- Animated text: in the second scene the man who is testing Officer K has suddenly more emotion in his voice than the first scene. I tried to animatie 
+- Animated text: in the second scene the man who is testing Officer K has suddenly more emotion in his voice than the first scene. I tried to animatie these sentences in certain ways, but it didn't work out in my final code. To practise the code I've made a codepen for how it could look like which you can see [here]https://codepen.io/davidvanr21/pen/LYbKGzR(). I also wanted to make some sentences zoom in a bit, but [that effect](https://jsfiddle.net/thirtydot/6HCRs/) only worked out with a `:hover` in the code which is not very useful for Closed Captions.
 I really do like this project and I think there can be more done for the ones who are deaf. A good user experience is still a bit far away. 
 
 
