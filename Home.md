@@ -71,17 +71,17 @@ Add nonsense will trigger you to make as much as possible and make things out of
 
 In this project we could choose between using a given font with very much variations, but I've chosen to limit myself by the system font of the user. Because this project is all about accessibility and exclusive design, I think it is a better choice to use the user system font. If some users have installed their own font for preference, this project needs to be adjusted to them.
 
-**Future Idead**
+**Future Ideas**
 
 While I was experimenting with animations and options for the project. I had the plan to add some other stuff that after long trying didn't work in my code. The things that are possible to add sometime are:
 - **Background Gradient effect:** a more random background effect I came across and really liked was [this](https://codepen.io/ray7551/pen/EbVmZd) one. I think it will ad some more character to the second scene of the video. It is a more floaty and wavy effect that fits the movie.
-- Ania
+- Animated text: in the second scene the man who is testing Officer K has suddenly more emotion in his voice than the first scene. I tried to animatie 
 I really do like this project and I think there can be more done for the ones who are deaf. A good user experience is still a bit far away. 
 
 
 # Feedback
 
-In Dutch only
+_Dutch Only_
 
 ## Feedback 12 maart
 Vandaag hebben we voor de laatste keer met Darice gesproken. Mijn project stond uiteraard nog een beetje in de stijgers, maar ik heb wel wat kunnen laten zien. De feedback die ik heb gekregen:
