@@ -7,7 +7,7 @@ I'll make this project for **Darice da Cuba** who became completely deaf since 2
 - [Inclusive Design Principles](https://github.com/davidvanr21/web-typography-20-21/wiki/Web-Typography-Project#design-choices)
 - [Design Choices & Feeback](https://github.com/davidvanr21/web-typography-20-21/wiki/Web-Typography-Project#design-choices)
 
-# Research
+# Research 🔍 
 The main focus of this project was experimenting with CSS and visualise the sounds of the film as good as possible, but I think that it is very important to do some research about this subject before we start creating and coding. What kind of subtitles are there nowadays? What are strong visual components to use and how can you translate this into code? Also I didn't know the movie we were working with. Enough to think about!
 
 A few aspects where I found some more information about:
@@ -36,10 +36,10 @@ There a some differences between normal subtitles and closed captions. The most 
 ## Tools
 There are some platforms that use the Closed Captions which is better than nothing, but it's still not good enough. I was looking for tools or companies that are specific working on subtitles in the visual way, but couldn't find anything useful. For example I came across [subcatch](https://subcatch.nl/) that looked pretty nice at first. So I installed the app they've made, but the subtitles are very static, they also are not in sync with the film and overall, it's not that practical to keep your phone in front of your screen when you're watching a movie.
 
-# Inclusive Design Principles
+# Inclusive Design Principles 🎨 
 I have a few things a need to keep in mind while working on this project. I have my own wishes, but also Vasilis and Darice have their own. **Vasilis** wants me to experiment a lot with as much as different style types and colors. He wants me to make it as crazy as possible to reduce choices afterwards. **Darice** told us that she's a minimalist and doesn't like to much nonsense around the film. A interesting combination of different types of views. 
 
-Because this project case is so unique, it's very important too make good decisions for the final file. Before I started this project, I already had a vision to make the project as realistic as possible. With this, I mean that the project could be used in cinemas and big platforms (such as Netflix or Amazon Prime). With this idea in mind, it
+Because this project case is so unique, it's very important too make good decisions for the final file. Before I started this project, I already had a vision to make the project as realistic as possible. With this, I mean that the project could be used in cinemas and big platforms (such as Netflix or Amazon Prime).
 
 ## Study Situation
 Study situation is all about getting to know the context of the client we make our product for. In this case it's all about Darice and her capabilities. We had the opportunity to talk two times with her to get to know her situation. It's important to know the user who is going to use your product almost always and so it is in this project. On the 5th of march we had a short meeting with Darice. It was the first time that I've spoken to her, but it went very well because of the writing interpreter who was also joined in the call. We had prepared some questions in advance to gain a specific insight into Darice's experiences around watching films. Some very interesting insights came out of the conversation and it helped me to get a clear vision of the life of Darice. 
