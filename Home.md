@@ -4,6 +4,7 @@ In this wiki I will walk you through my process of this three-week project. Let 
 
 I'll make this project for **Darice da Cuba** who became completely deaf since 2007. The project coach will be **Vasilis van Gemert** with assistent **May Johansson**. The debrief can be found in the [READMY.md](https://github.com/davidvanr21/web-typography-20-21#web-typography-20202021) file. Dutch only. The proces of my project can be found here and I categorised it into two main chapters:
 - [Research](https://github.com/davidvanr21/web-typography-20-21/wiki/Web-Typography-Project#research)
+- [Inclusive Design Principles](https://github.com/davidvanr21/web-typography-20-21/wiki/Web-Typography-Project#design-choices)
 - [Design Choices & Feeback](https://github.com/davidvanr21/web-typography-20-21/wiki/Web-Typography-Project#design-choices)
 
 # Research
@@ -27,12 +28,15 @@ Some things that are good to know to understand the scene a bit better:
 
 ## Closed Captions
 ### Closed and Open Captions
-You probably know **Closed Captions**. This method is used by the biggest platforms and can get turned on with the CC button. The major benefit of closed captions is their flexibility. They can be turned on or off by the user, and they can be edited easily because they are a separate file. But there are also Open Captions. These subtitles are kind of "burnt" onto the video and can't be turned off. 
+You probably know **Closed Captions**. This method is used by the biggest platforms and can get turned on with the CC button. The major benefit of closed captions is their flexibility. They can be turned on or off by the user, and they can be edited easily because they are a separate file. But there are also Open Captions. These subtitles are kind of "burnt" onto the video and can't be turned off. Open captions always are in view.
+
+### Subtitles & Closed Captions
+There a some differences between normal subtitles and closed captions. The most important thingWatch an overview [here](https://www.3playmedia.com/blog/whats-the-difference-subtitles-for-the-deaf-and-hard-of-hearing-sdh-v-closed-captions/).
 
 ## Tools
 There are some platforms that use the Closed Captions which is better than nothing, but it's still not good enough. I was looking for tools or companies that are specific working on subtitles in the visual way, but couldn't find anything useful. For example I came across [subcatch](https://subcatch.nl/) that looked pretty nice at first. So I installed the app they've made, but the subtitles are very static, they also are not in sync with the film and overall, it's not that practical to keep your phone in front of your screen when you're watching a movie.
 
-# Design Choices & Feedback
+# Inclusive Design Principles
 I have a few things a need to keep in mind while working on this project. I have my own wishes, but also Vasilis and Darice have their own. **Vasilis** wants me to experiment a lot with as much as different style types and colors. He wants me to make it as crazy as possible to reduce choices afterwards. **Darice** told us that she's a minimalist and doesn't like to much nonsense around the film. A interesting combination of different types of views. 
 
 Because this project case is so unique, it's very important too make good decisions for the final file. Before I started this project, I already had a vision to make the project as realistic as possible. With this, I mean that the project could be used in cinemas and big platforms (such as Netflix or Amazon Prime). With this idea in mind, it
@@ -61,8 +65,17 @@ This is about prioritising the different perspectives of the stakeholders of thi
 ## Add nonsense
 Add nonsense will trigger you to make as much as possible and make things out of your comfort-zone. I adjusted this principle with experimenting with font-colours, background-colours and animation . It think it's more a proces thing than it is for the final product. But to add nonsense while working on the project, you will discover all kinds of possibilities.
 
-## System Default Font
+## Other Design Choices
+
+**System Default Font**
+
 In this project we could choose between using a given font with very much variations, but I've chosen to limit myself by the system font of the user. Because this project is all about accessibility and exclusive design, I think it is a better choice to use the user system font. If some users have installed their own font for preference, this project needs to be adjusted to them.
+
+** Future Idead **
+While I was experimenting with animations and options for the project. I had the plan to add some other stuff that after long trying didn't work in my code. The things that are possible to add sometime are:
+- Background Gradient effect: a more random background effect I came across and really liked was [this](https://codepen.io/ray7551/pen/EbVmZd) one. I think it will ad some more character to the second scene of the video. It is a more floaty and wavy effect that fits the movie.
+I really do like this project and I think there can be more done for the ones who are deaf. A good user experience is still a bit far away. 
+
 
 # Feedback
 
